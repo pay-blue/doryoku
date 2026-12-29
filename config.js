@@ -2,11 +2,11 @@
 // このファイルは、更新のときに上書きしません
 window.DORYOKU_CONFIG = {
   firebase: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    storageBucket: "",
-    messagingSenderId: "",
-    appId: ""
+    apiKey: "AIzaSyBIjxVV2_ijnXAvBcvurDg0HMm6Ah3spgg",
+    authDomain: "doryoku-bd2dd.firebaseapp.com",
+    projectId: "doryoku-bd2dd",
+    storageBucket: "doryoku-bd2dd.firebasestorage.app",
+    messagingSenderId: "1047155992959",
+    appId: "1:1047155992959:web:e075fd84dde93fe4d8524a"
   }
 };
