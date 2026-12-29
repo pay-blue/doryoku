@@ -279,3 +279,50 @@ ul { list-style: none; margin: 0; padding: 0; }
 .ai-out { margin-top: 12px; min-height: 220px; background: var(--surface-2); border-radius: 12px; padding: 12px 14px; font-size: 14.5px; line-height: 1.7; }
 #ai-sheet .acts { margin-top: 4px; }
 #study-quick + .fld { margin-top: 10px; }
+.why { font-size: 13px; color: var(--danger); min-height: 40px; overflow-wrap: anywhere; }
+/* v1.2: ホーム画面から開いたとき */
+.top { padding-top: env(safe-area-inset-top); height: calc(56px + env(safe-area-inset-top)); }
+body { overscroll-behavior-y: none; }
+
+/* v1.3: 体重の予想と本棚 */
+.chart.tall { height: auto; aspect-ratio: 340 / 180; }
+.chart .now { stroke: var(--line); stroke-width: 1; stroke-dasharray: 2 3; }
+.chart .fline { stroke-width: 2.2; stroke-dasharray: 6 4; stroke-linecap: round; fill: none; }
+.chart .fline.body { stroke: var(--body-fg); }
+.chart .fline.meal { stroke: color-mix(in srgb, var(--meal-fg) 75%, #fff); }
+.fc { background: var(--k-bg); color: var(--k-fg); border-radius: 12px; padding: 10px 14px; margin-top: 10px; min-height: 96px; display: flex; flex-direction: column; gap: 2px; }
+.fc-n { font-size: 12px; display: flex; align-items: center; gap: 8px; }
+.fc-n .dash { width: 22px; border-top: 2.5px dashed currentColor; }
+.fc-v { display: flex; gap: 18px; font-size: 13px; flex-wrap: wrap; }
+.fc-v b { font-size: 24px; font-weight: 500; margin: 0 2px 0 4px; }
+.fc-v.none { font-size: 13px; padding: 8px 0; }
+.fc-s { font-size: 11.5px; opacity: .9; min-height: 17px; }
+.fc-note { margin-top: 10px; }
+.bk-head { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.bk-head .chips { flex: 1; min-width: 0; }
+.shelf { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 12px; }
+.shelf .empty { grid-column: 1 / -1; }
+@media (min-width: 560px) { .shelf { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.bk { border: 0; background: transparent; padding: 0; text-align: left; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.cover { position: relative; display: block; width: 100%; aspect-ratio: 2 / 3; border-radius: 6px; overflow: hidden; background: var(--study-bg); border: 1px solid var(--line-2); flex: none; }
+.cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cover-t { position: absolute; inset: 0; padding: 10px 8px; font-size: 12px; line-height: 1.4; color: var(--study-fg); overflow: hidden; overflow-wrap: anywhere; }
+.cover.reading::after { content: ""; position: absolute; top: 0; right: 10px; width: 14px; height: 22px; background: var(--study-fg); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 72%, 0 100%); opacity: .85; }
+.bk-t { font-size: 12px; line-height: 1.35; height: 2.7em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.bk-main { display: flex; gap: 14px; align-items: flex-start; }
+.bk-main .cover { width: 92px; }
+.row-new.find { grid-template-columns: 1fr auto auto; }
+.ib.ton2 { background: color-mix(in srgb, var(--accent) 16%, #fff); color: #1d3557; height: 40px; margin-bottom: 2px; }
+#book-form .acts { display: grid; grid-template-columns: 1fr auto auto; }
+#book-form .err { margin: 2px 0 6px; }
+.chip.clipc { max-width: 100%; overflow: hidden; text-overflow: ellipsis; display: inline-block; line-height: 32px; }
+.scan { position: fixed; inset: 0; z-index: 40; background: #111; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 16px; }
+.scan video { width: 100%; max-width: 480px; border-radius: 12px; background: #000; }
+.scan p { font-size: 14px; text-align: center; }
+@media (max-width: 360px) { .nav a { font-size: 10px; } .nav .pill { width: 48px; } }
+.fab { position: fixed; right: 16px; bottom: calc(96px + env(safe-area-inset-bottom)); z-index: 7; height: 52px; padding: 0 20px 0 14px; border: 0; border-radius: 16px;
+  background: color-mix(in srgb, var(--accent) 22%, #fff); color: #1d3557; font-weight: 500; font-size: 14px; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 2px 8px rgba(30, 40, 60, .22); }
+@media (min-width: 900px) { .fab { bottom: 28px; right: 28px; } }
+.shelf { padding-bottom: 72px; }
+.cover.reading .cover-t { padding-right: 30px; }
+#book-form .acts > :first-child { justify-self: start; }
