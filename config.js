@@ -9,5 +9,5 @@ window.DORYOKU_CONFIG = {
     messagingSenderId: "1047155992959",
     appId: "1:1047155992959:web:e075fd84dde93fe4d8524a"
   },
-      appCheckSiteKey: "6LfPJ1QuAAAAAJpw7Bce_VR387QJRJvE8zsu4L6Y"
+      appCheckSiteKey: "6LfBxFQuAAAAAP_p1WICgdUhLezY8CBciOe8VML2"
 };
