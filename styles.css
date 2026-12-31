@@ -326,3 +326,4 @@ body { overscroll-behavior-y: none; }
 .shelf { padding-bottom: 72px; }
 .cover.reading .cover-t { padding-right: 30px; }
 #book-form .acts > :first-child { justify-self: start; }
+.chk { min-height: 66px; margin-top: 8px; font-size: 13px; color: var(--dim); overflow-wrap: anywhere; }
